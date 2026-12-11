@@ -115,10 +115,10 @@ NOTE: Para obter informações sobre a versão do sistema operacional e do SCST,
 * Suporte para RHEL:
 +
 ** Compatível com: 8.9, 8.7, 8.6, 8.5 e 8.4.
-** Recomendado: 9.5, 9.4, 9.2, 9.0, 8.10 e 8.8.
+** Recomendado: 9.4, 9.2, 9.0, 8.10 e 8.8.
 
 
-* Suporte para o Rocky Linux 9.5 e 8.10.
+* Suporte para o Rocky Linux 8.10.
 * Adiciona novos certificados para verificação de assinatura de código.
 * Adicionado suporte para ignorar as verificações de assinatura de código usando a `-skip-code-signature-check` flag.
 * O instalador exibe avisos quando detecta certificados de assinatura de código expirados.
@@ -135,7 +135,7 @@ NOTE: Para obter informações sobre a versão do sistema operacional e do SCST,
 ** Recomendado: 9.4, 9.2, 9.0, 8.10 e 8.8.
 
 
-* Suporte para o Rocky Linux 9.5 e 8.10.
+* Suporte para o Rocky Linux 8.10.
 * Suporte a FIPS para RHEL e Rocky Linux.
 * Foram adicionadas melhorias de desempenho para maior escalabilidade.
 * Nomes de arquivo aprimorados para simplificar a configuração de certificados assinados por PKI.

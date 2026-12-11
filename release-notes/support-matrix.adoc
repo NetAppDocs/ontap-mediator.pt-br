@@ -335,7 +335,7 @@ Compatível
  a| 
 Compatível
  a| 
-Sim
+Não
  a| 
 Não
  a| 
@@ -1186,9 +1186,9 @@ Sim (9.7)
  a| 
 Sim (9.6 e 9.4)
  a| 
-Sim (9.5)
+Não
  a| 
-Sim (9.5)
+Não
  a| 
 Sim (9.4)
  a| 

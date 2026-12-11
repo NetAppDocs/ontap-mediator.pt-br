@@ -124,11 +124,6 @@ openssl ocsp -issuer csc-prod-chain-ONTAP-Mediator.pem -CAfile csc-prod-chain-ON
 
 . Verifique a cadeia de confiança do CSC e as datas de expiração no host local:
 +
-[source, cli]
-----
-openssl verify
-----
-+
 
 NOTE: A `openssl` versão do PATH deve ter um certificado válido `cert.pem` (não autoassinado).
 
@@ -165,11 +160,6 @@ openssl ts -verify -data ontap-mediator-1.13.0 -in ontap-mediator-1.13.0.tsr -CA
 NOTE: `.tsr` os arquivos contêm a resposta de registro de data e hora associada ao instalador e à assinatura do código. O processamento confirma que o registro de data e hora tem uma assinatura válida da TSA e que seu arquivo de entrada não foi alterado. Sua máquina realiza a verificação localmente. Você não precisa acessar os servidores da TSA.
 
 . Verifique as assinaturas em relação à chave:
-+
-[source, cli]
-----
-openssl -dgst -verify
-----
 +
 [source, cli]
 ----
